@@ -1,25 +1,31 @@
 ## February 2017
-log 1 - Fri Feb 3 : 
-
-log 2 - Wed Feb 8 : 
-
-log 3 - Wed Feb 8 :
-
-log 4 - Wed Feb 8 : 
-
-log 5 - Wed Feb 9: 
+Fri Feb 3 Team meeting : Status of project, continue to Improve the neuronal network created to identify the numbers, and start create our dataset.
+<br>
+Wed Feb 8 Meeting with Yoav: Display him the our new neuronal network.
+<br>
+Wed Feb 8 Meeting with Roy: Display your progress, get feedback and improvement our project
+<br>
+Wed Feb 8 - Team meeting: Create DATASET containing cars and people and start learning our neuronal network to recognize this dataset.
+<br>
+Wed Feb 9 - Team meeting: Convert our calendar from google calendar to this wiki page.
+<br>
 
 ## January 2017
-log 1 - Fri Jan 13 : 
-
-log 2 - Fri Jan 27 : 
+Fri Jan 13 : Team meeting: Status of project, describe each other of the learning progress.
+<br>
+Fri Jan 27 : Team meeting: Status of project, Improve the neuronal network created to identify the numbers. 
+<br>
 
 ## December 2016
-log 1 - Fri Dec 2, 2016 : 
-
-log 2 - Fri Dec 16, 2016 : 
-
-log 3 - Fri Dec 30, 2016 : 
+Fri Dec 2, 2016 Team meeting: Staffing of the sub-projects:
+1. Classification object - Shimon Davino
+2. measure similarity - Yaakov mushnik
+<br>
+Fri Dec 16, 2016 Team meeting: Status of project, describe each other of the learning progress, setting new goals
+for next meeting.
+<br>
+Fri Dec 30, 2016 Team meeting: Status of project, Thinking about how to define the structure of the neural network in two projects.
+<br>
 
 ## November 2016
 Fri Nov 4, 2016 - Team meeting : Choosing project mentor (Dr. Roy Yitzhaki), Start creating a project plan for further work
