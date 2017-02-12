@@ -47,5 +47,5 @@ split the project to two sub projects :
 ## October 2016
 **Fri Oct 14, 2016 - The first team meeting :** Choosing a project and setting up a meeting with Yoav from ProTrack
 <br>
-**Thu Oct 27, 2016 - Introductory meeting : **first meeting in ProTrack Understanding the problem.
+**Thu Oct 27, 2016 - Introductory meeting : ** First meeting in ProTrack Understanding the problem.
 <br>
