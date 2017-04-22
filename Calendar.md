@@ -1,19 +1,35 @@
-## February 2017
-**Fri Feb 3 Team meeting :** Status of project, continue to Improve the neuronal network created to identify the numbers, and start create our dataset.
+## April 2017
+**Fri Apr 7 Team meeting :** Status of project, continue working on Classification object and measure similarity.
 <br>
-**Wed Feb 8 Meeting with Yoav:** Display him the our new neuronal network.
+**Sat Apr 22 Team meeting :** Status of project, working on Moderator Report.
+<br>
+
+## March 2017
+**Wed Mar 8  Team meeting :** Status of project, continue working on Classification object and measure similarity.
+<br>
+**Sun Mar 26 Meeting with Roy:** Display your progress, get feedback and improvement our project.
+<br>
+**Mon Mar 27 - Team meeting:** Status of project, create GUI for display and testing neural network. 
+<br>
+
+## February 2017
+**Fri Feb 3 Team meeting :** Status of project, continue to Improve the neural network created to identify the numbers, and start create our dataset.
+<br>
+**Wed Feb 8 Meeting with Yoav:** Display him the our new neural network.
 <br>
 **Wed Feb 8 Meeting with Roy:** Display your progress, get feedback and improvement our project
 <br>
-**Wed Feb 8 - Team meeting:** Create DATASET containing cars and people and start learning our neuronal network to recognize this dataset.
+**Wed Feb 8 - Team meeting:** Create DATASET containing cars and people and start learning our neural network to recognize this dataset.
 <br>
 **Wed Feb 9 - Team meeting:** Convert our calendar from google calendar to this wiki page.
+<br>
+**Mon Feb 20 - Team meeting:** Status of project, define our project neural networks.
 <br>
 
 ## January 2017
 **Fri Jan 13 - Team meeting:** Status of project, describe each other of the learning progress.
 <br>
-**Fri Jan 27 - Team meeting:** Status of project, Improve the neuronal network created to identify the numbers. 
+**Fri Jan 27 - Team meeting:** Status of project, Improve the neural network created to identify the numbers. 
 <br>
 
 ## December 2016
