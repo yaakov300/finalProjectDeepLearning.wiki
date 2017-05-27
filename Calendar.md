@@ -1,3 +1,11 @@
+## May 2017
+**Wed May 10 Team meeting :** Status of project, working on dataset, improve pkl file.
+<br>
+**Sun May 21 Team meeting :** Status of project, working on CNN architecture and design.
+<br>
+**Sat May 27 Team meeting :** Status of project, Examine options for running the code in the cloud for better performance (AWS,Azure,Google cloud).
+<br>
+
 ## April 2017
 **Fri Apr 7 Team meeting :** Status of project, continue working on Classification object and measure similarity.
 <br>
