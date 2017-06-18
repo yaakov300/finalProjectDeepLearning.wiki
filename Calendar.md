@@ -1,3 +1,13 @@
+## June 2017
+**Sun June 4 Team meeting :** Status of project, working on alexNet Network
+<br>
+**Mon June 12 Team meeting :** Status of project, improve AlexNet Network to classify "Animals", "Cars" and People.
+<br>
+**Fri June 16 Team meeting :** Status of project, running alexNet on AWS and create web servies to running other Networks
+<br>
+**Sun June 18 Team meeting :** Status of project, continue running alexNet on AWS and continue working in web servies to rining other Networks
+<br>
+
 ## May 2017
 **Wed May 10 Team meeting :** Status of project, working on dataset, improve pkl file.
 <br>
